@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Employee Management">
+        <template if:true={employees}>
+            <lightning-datatable
+                key-field="Id"
+                data={employees}
+                columns={columns}>
+            </lightning-datatable>
+        </template>
+    </lightning-card>
+</template>

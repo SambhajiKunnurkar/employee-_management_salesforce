@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="New Employee">
+        <div class="slds-p-around_medium">
+
+            <lightning-record-form
+                object-api-name="Employee__c"
+                fields={fields}
+                columns="2"
+                onsuccess={handleSuccess}>
+            </lightning-record-form>
+
+        </div>
+    </lightning-card>
+</template>
